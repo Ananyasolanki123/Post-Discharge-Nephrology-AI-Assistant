@@ -1,0 +1,366 @@
+[
+    {
+        "patient_name": "Nicole Jones",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Low sodium (2g/day), fluid restriction (1.5L/day)",
+        "follow_up": "Nephrology clinic on 2025-11-23",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Jasmine Guerra",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Hypertensive Nephrosclerosis",
+        "medications": [
+            "Amlodipine 5mg daily",
+            "Metoprolol Succinate 50mg daily"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-12-02",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Kenneth Harris",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "ESRD - New Dialysis Access",
+        "medications": [
+            "Aspirin 81mg daily",
+            "Dialysis 3x per week starting Monday"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-12-05",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "David Alexander",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Low sodium (2g/day), fluid restriction (1.5L/day)",
+        "follow_up": "Nephrology clinic on 2025-11-29",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "James Henry",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Chronic Kidney Disease Stage 3",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Low sodium (2g/day), fluid restriction (1.5L/day)",
+        "follow_up": "Nephrology clinic on 2025-11-25",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Melissa Green MD",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Hypertensive Nephrosclerosis",
+        "medications": [
+            "Amlodipine 5mg daily",
+            "Metoprolol Succinate 50mg daily"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-12-03",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Mario Bryant",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-11-27",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Gina Mathis",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-11-27",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Philip Miller",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "ESRD - New Dialysis Access",
+        "medications": [
+            "Aspirin 81mg daily",
+            "Dialysis 3x per week starting Monday"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-11-26",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Alisha Fields",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Hypertensive Nephrosclerosis",
+        "medications": [
+            "Amlodipine 5mg daily",
+            "Metoprolol Succinate 50mg daily"
+        ],
+        "dietary_restrictions": "Low sodium (2g/day), fluid restriction (1.5L/day)",
+        "follow_up": "Nephrology clinic on 2025-11-17",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Erica Spencer",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-11-19",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Walter Howell",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Hypertensive Nephrosclerosis",
+        "medications": [
+            "Amlodipine 5mg daily",
+            "Metoprolol Succinate 50mg daily"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-11-29",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Nathaniel Osborn",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-11-29",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Valerie Thompson",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Chronic Kidney Disease Stage 3",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-11-19",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Christopher Dennis",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "ESRD - New Dialysis Access",
+        "medications": [
+            "Aspirin 81mg daily",
+            "Dialysis 3x per week starting Monday"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-12-05",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Michael Fox",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Chronic Kidney Disease Stage 3",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-11-26",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Cody Cabrera",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "ESRD - New Dialysis Access",
+        "medications": [
+            "Aspirin 81mg daily",
+            "Dialysis 3x per week starting Monday"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-11-29",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Daniel Brown",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-11-17",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Michael Skinner",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "ESRD - New Dialysis Access",
+        "medications": [
+            "Aspirin 81mg daily",
+            "Dialysis 3x per week starting Monday"
+        ],
+        "dietary_restrictions": "Low sodium (2g/day), fluid restriction (1.5L/day)",
+        "follow_up": "Nephrology clinic on 2025-11-30",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Lisa Jackson",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-11-30",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Mrs. Brandi Sutton",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-11-27",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "David Burch",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Hypertensive Nephrosclerosis",
+        "medications": [
+            "Amlodipine 5mg daily",
+            "Metoprolol Succinate 50mg daily"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-11-18",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Joshua Robinson",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Low sodium (2g/day), fluid restriction (1.5L/day)",
+        "follow_up": "Nephrology clinic on 2025-12-05",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Michelle Smith",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Hypertensive Nephrosclerosis",
+        "medications": [
+            "Amlodipine 5mg daily",
+            "Metoprolol Succinate 50mg daily"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-11-17",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Derrick Harvey",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Low sodium (2g/day), fluid restriction (1.5L/day)",
+        "follow_up": "Nephrology clinic on 2025-12-08",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Aaron Thompson",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Diabetic diet, low potassium (< 2g/day)",
+        "follow_up": "Nephrology clinic on 2025-11-18",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Test User John Smith",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "ESRD - New Dialysis Access",
+        "medications": [
+            "Aspirin 81mg daily",
+            "Dialysis 3x per week starting Monday"
+        ],
+        "dietary_restrictions": "Fluid restriction (1L/day), strictly avoid NSAIDs",
+        "follow_up": "Nephrology clinic on 2025-12-06",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    },
+    {
+        "patient_name": "Test User Alice Johnson",
+        "discharge_date": "2025-11-10",
+        "primary_diagnosis": "Diabetic Nephropathy (Stage 4)",
+        "medications": [
+            "Lisinopril 10mg daily",
+            "Furosemide 20mg twice daily"
+        ],
+        "dietary_restrictions": "Low sodium (2g/day), fluid restriction (1.5L/day)",
+        "follow_up": "Nephrology clinic on 2025-11-26",
+        "warning_signs": "Swelling in legs/ankles, sudden shortness of breath, sudden weight gain (> 5 lbs/day).",
+        "discharge_instructions": "Monitor BP and weight daily. Call clinic immediately for any warning signs."
+    }
+]
