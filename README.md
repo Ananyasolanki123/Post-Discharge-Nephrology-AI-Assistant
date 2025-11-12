@@ -1,6 +1,4 @@
-Here’s a detailed **README** tailored for your Post-Discharge Nephrology AI Assistant project, including setup instructions, architecture, usage, and testing guidance:
 
----
 
 # 🩺 Post-Discharge Nephrology AI Assistant
 
