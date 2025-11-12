@@ -1,41 +1,15 @@
-# Core Frameworks and LLMs
-fastapi
-uvicorn
-
-langgraph
+python-dotenv
+langchain
 langchain-google-genai
-google-genai 
-python-dotenv 
-uuid
-# Core LangChain Ecosystem
-langchain>=0.2.0
-langchain-core>=0.2.0
-langchain-community>=0.2.0
-langchain-text-splitters>=0.2.0
-sentence-transformers
-ollama
-
-
-# Data Handling & Structured Reports
 faker
+langgraph
+fastapi
 pydantic
-pypdf
-prometheus-fastapi-instrumentator==7.1.0
-
-# RAG System (REFRAG Components)
-faiss-cpu                       # Core FAISS index for high-performance retrieval (replaces chromadb)
-pypdf                           # For initial PDF loading (Phase 2.1)
-langextract
-langchain-community>=0.2.0
-faiss-cpu
-transformers
-torch
-sentencepiece
-
-# Specific Libraries Required by REFRAG Implementation
-transformers==4.43.3
-accelerate
-sacrebleu
-sentencepiece
-numpy
+starlette-exporter>=0.23.0
+asyncio
+langchain-community
+langchain-text-splitters
 streamlit
+requests
+faiss-cpu
+uvicorn
