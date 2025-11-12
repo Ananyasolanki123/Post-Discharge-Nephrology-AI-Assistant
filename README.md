@@ -205,7 +205,7 @@ CLINICAL_AI/
 * **SQLite3** → Patient report database
 * **FastAPI / Uvicorn** → API hosting
 * **ChatGoogleGenerativeAI** → Gemini LLM calls
-* **Python 3.10+**
+* **Python 3.12.6**
 * **REFRAG** -> Data extraction
 
 ---
